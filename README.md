@@ -8,7 +8,7 @@
 
 ## Запуск
 ```bash
-cp .env.example .env        # за потреби змініть пароль
+cp .env.example .env        
 docker compose up -d --build
 ```
 Сайт: http://localhost:8080/
